@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tileset version="1.8" tiledversion="1.12.0" name="neighborhood" tilewidth="64" tileheight="64" tilecount="256" columns="16">
+ <image source="../assets/neighborhood/neighborhood_tiles.png" width="1024" height="1024"/>
+ <tile id="0" type="terrain">
+  <properties>
+   <property name="category" value="street"/>
+   <property name="walkable" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1" type="terrain">
+  <properties>
+   <property name="category" value="sidewalk"/>
+   <property name="walkable" value="true"/>
+  </properties>
+ </tile>
+ <tile id="2" type="terrain">
+  <properties>
+   <property name="category" value="grass"/>
+   <property name="walkable" value="true"/>
+  </properties>
+ </tile>
+ <tile id="3" type="terrain">
+  <properties>
+   <property name="category" value="fence"/>
+   <property name="collidable" value="true"/>
+  </properties>
+ </tile>
+ <tile id="16" type="building">
+  <properties>
+   <property name="category" value="house"/>
+   <property name="collidable" value="true"/>
+  </properties>
+ </tile>
+ <tile id="17" type="building">
+  <properties>
+   <property name="category" value="apartment"/>
+   <property name="collidable" value="true"/>
+  </properties>
+ </tile>
+ <tile id="18" type="building">
+  <properties>
+   <property name="category" value="shop"/>
+   <property name="collidable" value="true"/>
+  </properties>
+ </tile>
+ <tile id="19" type="building">
+  <properties>
+   <property name="category" value="office"/>
+   <property name="collidable" value="true"/>
+  </properties>
+ </tile>
+</tileset>

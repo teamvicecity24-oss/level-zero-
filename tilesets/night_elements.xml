@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tileset version="1.8" tiledversion="1.12.0" name="night_elements" tilewidth="64" tileheight="64" tilecount="256" columns="16">
+ <image source="../assets/night/night_elements.png" width="1024" height="1024"/>
+ <tile id="0" type="background">
+  <properties>
+   <property name="category" value="sky"/>
+   <property name="layer" value="background"/>
+  </properties>
+ </tile>
+ <tile id="1" type="background">
+  <properties>
+   <property name="category" value="moon_full"/>
+   <property name="layer" value="background"/>
+   <property name="light_source" value="true"/>
+  </properties>
+ </tile>
+ <tile id="2" type="background">
+  <properties>
+   <property name="category" value="moon_crescent"/>
+   <property name="layer" value="background"/>
+   <property name="light_source" value="true"/>
+  </properties>
+ </tile>
+ <tile id="3" type="background">
+  <properties>
+   <property name="category" value="cloud_dark"/>
+   <property name="layer" value="background"/>
+  </properties>
+ </tile>
+ <tile id="4" type="background">
+   <properties>
+    <property name="category" value="cloud_storm"/>
+    <property name="layer" value="background"/>
+   </properties>
+  </tile>
+ <tile id="16" type="decoration">
+  <properties>
+   <property name="category" value="street_lamp"/>
+   <property name="light_source" value="true"/>
+   <property name="collidable" value="true"/>
+  </properties>
+ </tile>
+ <tile id="17" type="decoration">
+  <properties>
+   <property name="category" value="window_lit"/>
+   <property name="light_source" value="true"/>
+   <property name="building_part" value="true"/>
+  </properties>
+ </tile>
+ <tile id="18" type="decoration">
+  <properties>
+   <property name="category" value="window_dark"/>
+   <property name="building_part" value="true"/>
+  </properties>
+ </tile>
+ <tile id="19" type="background">
+  <properties>
+   <property name="category" value="shadow"/>
+   <property name="layer" value="background"/>
+  </properties>
+ </tile>
+</tileset>
